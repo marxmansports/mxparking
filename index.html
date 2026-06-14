@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Private Driveway Parking – Inglewood, CA</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0d0d0d; color: #e0e0e0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; padding: 1.5rem; max-width: 720px; margin: 0 auto; }
+  .hero { background: #111; padding: 3rem 2rem; text-align: center; border-radius: 12px; margin-bottom: 1.5rem; border: 0.5px solid #222; }
+  .hero h1 { font-size: 28px; font-weight: 500; color: #fff; margin-bottom: 0.5rem; }
+  .hero p { font-size: 15px; color: #aaa; margin-bottom: 1.5rem; }
+  .badge { display: inline-block; background: #22c55e; color: #fff; font-size: 12px; padding: 4px 12px; border-radius: 999px; margin-bottom: 1rem; }
+  .avail-dot { width: 10px; height: 10px; border-radius: 50%; background: #fff; display: inline-block; margin-right: 6px; }
+  .tag { display: inline-block; background: #1a1a1a; border: 0.5px solid #333; color: #aaa; font-size: 12px; padding: 4px 10px; border-radius: 999px; margin: 2px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; margin-bottom: 1.5rem; }
+  .card { background: #1a1a1a; border: 0.5px solid #2a2a2a; border-radius: 12px; padding: 1.25rem; }
+  .card-label { font-size: 12px; color: #666; margin-bottom: 6px; }
+  .card-value { font-size: 22px; font-weight: 500; color: #fff; }
+  .card-sub { font-size: 13px; color: #555; margin-top: 4px; }
+  .section { background: #1a1a1a; border: 0.5px solid #2a2a2a; border-radius: 12px; padding: 1.5rem; margin-bottom: 1.5rem; }
+  .section h2 { font-size: 16px; font-weight: 500; color: #fff; margin-bottom: 1rem; }
+  .info-row { display: flex; align-items: flex-start; gap: 12px; padding: 0.75rem 0; border-bottom: 0.5px solid #222; }
+  .info-row:last-child { border-bottom: none; }
+  .info-icon { color: #22c55e; font-size: 18px; margin-top: 2px; }
+  .info-label { font-size: 12px; color: #666; margin-bottom: 2px; }
+  .info-value { font-size: 14px; color: #ccc; }
+  .calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+  .cal-header { font-size: 11px; color: #555; text-align: center; padding: 4px 0; }
+  .cal-day { aspect-ratio: 1; display: flex; align-items: center; justify-content: center; border-radius: 6px; font-size: 12px; cursor: pointer; border: 0.5px solid transparent; }
+  .cal-day.available { background: #0f2a1a; color: #22c55e; border-color: #22c55e33; }
+  .cal-day.taken { background: #1f1515; color: #444; border-color: #33222233; text-decoration: line-through; }
+  .cal-day.today { background: #22c55e; color: #fff; font-weight: 500; }
+  .cal-day.empty { opacity: 0; pointer-events: none; }
+  .legend { display: flex; gap: 1rem; margin-top: 0.75rem; flex-wrap: wrap; }
+  .legend-item { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #666; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; }
+  .form-group { margin-bottom: 1rem; }
+  .form-group label { display: block; font-size: 12px; color: #666; margin-bottom: 6px; }
+  .form-group input, .form-group select, .form-group textarea {
+    width: 100%; background: #111; border: 0.5px solid #333; color: #e0e0e0;
+    border-radius: 8px; padding: 10px 12px; font-size: 14px; font-family: inherit;
+  }
+  .form-group textarea { resize: vertical; min-height: 80px; }
+  .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  .btn { width: 100%; background: #22c55e; color: #fff; border: none; border-radius: 8px; padding: 12px; font-size: 15px; font-weight: 500; cursor: pointer; font-family: inherit; margin-top: 0.5rem; }
+  .btn:hover { background: #16a34a; }
+  .success-msg { display: none; background: #0f2a1a; border: 0.5px solid #22c55e44; color: #22c55e; border-radius: 8px; padding: 12px; text-align: center; font-size: 14px; margin-top: 1rem; }
+  @media (max-width: 480px) { .form-row { grid-template-columns: 1fr; } body { padding: 1rem; } }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="badge"><span class="avail-dot"></span>Available now</div>
+  <h1>Private driveway parking</h1>
+  <p>Secure, private spot in Inglewood, CA — book by the hour or day</p>
+  <div>
+    <span class="tag"><i class="ti ti-shield-check"></i> Secure</span>
+    <span class="tag"><i class="ti ti-clock"></i> 24/7 access</span>
+    <span class="tag"><i class="ti ti-car"></i> 1 spot</span>
+    <span class="tag"><i class="ti ti-bolt"></i> EV friendly</span>
+  </div>
+</div>
+
+<div class="cards">
+  <div class="card"><div class="card-label">Hourly rate</div><div class="card-value">$5</div><div class="card-sub">per hour</div></div>
+  <div class="card"><div class="card-label">Daily rate</div><div class="card-value">$25</div><div class="card-sub">per day</div></div>
+  <div class="card"><div class="card-label">Weekly rate</div><div class="card-value">$120</div><div class="card-sub">per week</div></div>
+  <div class="card"><div class="card-label">Rating</div><div class="card-value">5.0 ★</div><div class="card-sub">12 reviews</div></div>
+</div>
+
+<div class="section">
+  <h2><i class="ti ti-map-pin" style="color:#22c55e; margin-right:6px"></i>Location & details</h2>
+  <div class="info-row">
+    <i class="ti ti-map-pin info-icon"></i>
+    <div><div class="info-label">Address</div><div class="info-value">Inglewood, CA 90301 — exact address sent after booking</div></div>
+  </div>
+  <div class="info-row">
+    <i class="ti ti-ruler info-icon"></i>
+    <div><div class="info-label">Spot size</div><div class="info-value">Standard — fits sedans, SUVs, and trucks</div></div>
+  </div>
+  <div class="info-row">
+    <i class="ti ti-clock info-icon"></i>
+    <div><div class="info-label">Access hours</div><div class="info-value">24 hours / 7 days a week</div></div>
+  </div>
+  <div class="info-row">
+    <i class="ti ti-home info-icon"></i>
+    <div><div class="info-label">Nearby</div><div class="info-value">SoFi Stadium · Kia Forum · LAX Airport</div></div>
+  </div>
+</div>
+
+<div class="section">
+  <h2><i class="ti ti-calendar" style="color:#22c55e; margin-right:6px"></i>Availability — June 2026</h2>
+  <div class="calendar" id="cal"></div>
+  <div class="legend">
+    <div class="legend-item"><div class="dot" style="background:#22c55e"></div>Available</div>
+    <div class="legend-item"><div class="dot" style="background:#333"></div>Booked</div>
+    <div class="legend-item"><div class="dot" style="background:#22c55e"></div>Today</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2><i class="ti ti-calendar-plus" style="color:#22c55e; margin-right:6px"></i>Book this spot</h2>
+  <div class="form-group"><label>Your name</label><input type="text" placeholder="John Smith" id="f-name" /></div>
+  <div class="form-group"><label>Email address</label><input type="email" placeholder="john@email.com" id="f-email" /></div>
+  <div class="form-row">
+    <div class="form-group"><label>Check-in date</label><input type="date" id="f-checkin" /></div>
+    <div class="form-group"><label>Check-out date</label><input type="date" id="f-checkout" /></div>
+  </div>
+  <div class="form-group">
+    <label>Booking type</label>
+    <select id="f-type"><option>Hourly</option><option>Daily</option><option>Weekly</option></select>
+  </div>
+  <div class="form-group"><label>Vehicle description (optional)</label><textarea placeholder="e.g. Black Toyota Camry, plate ABC-1234" id="f-vehicle"></textarea></div>
+  <button class="btn" onclick="submitForm()">Request booking</button>
+  <div class="success-msg" id="success-msg"><i class="ti ti-circle-check"></i> Booking request sent! You'll receive a confirmation email shortly.</div>
+</div>
+
+<script>
+const cal = document.getElementById('cal');
+['Su','Mo','Tu','We','Th','Fr','Sa'].forEach(d => {
+  const el = document.createElement('div');
+  el.className = 'cal-header';
+  el.textContent = d;
+  cal.appendChild(el);
+});
+const firstDay = new Date(2026, 5, 1).getDay();
+const taken = [15,16,20,21,22,27];
+for(let i=0;i<firstDay;i++){
+  const el=document.createElement('div'); el.className='cal-day empty'; cal.appendChild(el);
+}
+for(let d=1;d<=30;d++){
+  const el=document.createElement('div');
+  el.className = d===14 ? 'cal-day today' : taken.includes(d) ? 'cal-day taken' : 'cal-day available';
+  el.textContent=d; cal.appendChild(el);
+}
+function submitForm(){
+  const name=document.getElementById('f-name').value;
+  const email=document.getElementById('f-email').value;
+  if(!name||!email){alert('Please enter your name and email.');return;}
+  document.getElementById('success-msg').style.display='block';
+}
+</script>
+</body>
+</html>
